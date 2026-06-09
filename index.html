@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODERN SPACE 室内设计</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Microsoft YaHei",sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f8f8;
+color:#333;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#000;
+z-index:1000;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+}
+
+.logo{
+font-size:36px;
+font-weight:bold;
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+.hero{
+height:100vh;
+background:url("https://picsum.photos/1920/1080?random=100")
+center center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+color:white;
+background:rgba(0,0,0,.3);
+padding:40px;
+border-radius:20px;
+}
+
+.hero-content h1{
+font-size:90px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:28px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#d4a056;
+color:white;
+text-decoration:none;
+border-radius:50px;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+text-align:center;
+font-size:50px;
+margin-bottom:50px;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:2;
+font-size:20px;
+}
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+display:block;
+}
+
+.project-card h3{
+padding:20px;
+text-align:center;
+}
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.team-card{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.team-card img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+}
+
+.contact{
+background:#111;
+color:white;
+}
+
+.contact form{
+max-width:700px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+}
+
+.contact button{
+width:100%;
+padding:15px;
+border:none;
+background:#d4a056;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+
+<div class="logo">
+MODERN SPACE
+</div>
+
+<nav>
+<ul>
+<li><a href=" ">关于我们</a ></li>
+<li><a href="#portfolio">案例展示</a ></li>
+<li><a href="#team">设计团队</a ></li>
+<li><a href="#contact">联系我们</a ></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>MODERN SPACE</h1>
+<p>打造理想空间 · 创造品质生活</p >
+<a href="#contact" class="btn">预约咨询</a >
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>关于我们</h2>
+
+<p>
+MODERN SPACE专注于住宅、商业空间、办公空间与展览空间设计，
+通过现代设计理念与创新思维，
+为客户打造兼具艺术感与实用性的理想空间。
+</p >
+
+</section>
+
+<section id="portfolio">
+
+<h2>设计案例</h2>
+
+<div class="portfolio-grid">
+
+<div class="project-card">
+    <img src="图片考试用/商业空间设计考试专用用.jpg">
+    <h3>现代住宅设计</h3>
+</div>
+
+<div class="project-card">
+    <img src="图片考试用/现代建筑风格.jpg">
+    <h3>北欧风住宅</h3>
+</div>
+
+<div class="project-card">
+    <img src="图片考试用/考试专业办公室设计.webp">
+    <h3>办公空间设计</h3>
+</div>
+
+<div class="project-card">
+    <img src="图片考试用/考试照片2.jpg">
+    <h3>商业空间设计</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="team">
+
+<h2>设计团队</h2>
+
+<div class="team-grid">
+
+<div class="team-card">
+
+<h3>李设计师</h3>
+<p>住宅空间设计专家</p >
+</div>
+
+<div class="team-card">
+
+<h3>王设计师</h3>
+<p>商业空间规划师</p >
+</div>
+
+<div class="team-card">
+
+<h3>张设计师</h3>
+<p>软装与色彩顾问</p >
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>联系我们</h2>
+
+<form>
+
+<input type="text" placeholder="姓名">
+
+<input type="email" placeholder="邮箱">
+
+<textarea rows="6" placeholder="请输入您的设计需求"></textarea>
+
+<button type="submit">
+提交
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 MODERN SPACE 室内设计工作室
+</p >
+
+</footer>
+
+</body>
+</html>
